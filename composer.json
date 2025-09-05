@@ -1,0 +1,23 @@
+{
+    "name": "kevin/linked-list",
+    "description": "Library for a sorted doubly linked list",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "\\Kevin\\LinkedList\\": "src/",
+            "\\Kevin\\LinkedList\\tests": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Kevin Caporaso",
+            "email": "kevin@capnet.cc"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require-dev": {
+        "phpunit/phpunit": "^12.4@dev",
+        "phpstan/phpstan": "2.1.x-dev",
+        "squizlabs/php_codesniffer": "4.x-dev"
+    }
+}
